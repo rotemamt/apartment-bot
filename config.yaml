@@ -28,7 +28,7 @@ sources:
 
 telegram:
   # bot_token is read from the TELEGRAM_BOT_TOKEN env var (.env file), not stored here.
-  chat_id: "8520724454"
+  chat_id: "YOUR_CHAT_ID"
   # Public channel usernames (no @) to monitor. Remove any you don't want.
   channels:
   - "ILRentsTLV"
